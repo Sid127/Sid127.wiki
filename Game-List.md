@@ -1,0 +1,400 @@
+# List of games the Caco owns across platforms
+
+```
+checkbox - played
+bold - finished
+```
+### Battle.Net
+- [x] Overwatch
+
+### Bethesda.net
+- [x] **Quake**
+- [x] **Quake II**
+- [x] Quake III Arena
+
+### Epic Games
+- [ ] >observer_
+- [ ] A Short Hike
+- [ ] Absolute Drift
+- [x] **ABZU**
+- [ ] AER Memories of Old
+- [x] **Alan Wake**
+- [ ] Alan Wake's American Nightmare
+- [ ] Alien: Isolation
+- [ ] Amnesia:  The Dark Descent
+- [ ] Amnesia: A Machine for Pigs
+- [ ] Among Us
+- [ ] Anodyne 2: Return to Dust
+- [ ] Ape Out
+- [ ] ARK: Survival Evolved
+- [ ] Assassins Creed Syndicate
+- [ ] Aztez
+- [ ] Bad North Jotunn Edition
+- [x] Batman™ Arkham Asylum Game of the Year Edition
+- [ ] Batman™ Arkham City - Game of the Year Edition
+- [ ] Batman™ Arkham Knight
+- [ ] Blair Witch
+- [x] Borderlands 2
+- [ ] Borderlands: The Pre-Sequel
+- [ ] Cave Story+
+- [x] **Celeste**
+- [ ] Cities: Skylines
+- [ ] City of Brass
+- [ ] Close to the Sun
+- [ ] Conarium
+- [ ] Costume Quest
+- [ ] Crashlands
+- [ ] Crying Suns
+- [ ] Darksiders II Deathinitive Edition
+- [x] Darksiders Warmastered Edition
+- [x] Dauntless
+- [ ] Dead by Daylight
+- [ ] Death Coming
+- [x] Diabotical
+- [ ] Drawful 2
+- [x] Elite Dangerous: Horizons
+- [x] Enter the Gungeon
+- [ ] Europa Universalis IV
+- [ ] Everything
+- [ ] Faeria
+- [ ] Farming Simulator 19
+- [ ] Faster Than Light
+- [ ] Fez
+- [ ] Figment
+- [ ] For Honor
+- [ ] For The King
+- [x] Fortnite
+- [ ] Ghostbusters The Video Game Remastered
+- [ ] GNOG
+- [ ] God's Trigger
+- [ ] Gone Home
+- [ ] GoNNER
+- [x] Grand Theft Auto V
+- [ ] Halcyon 6
+- [x] **Hell is other demons**
+- [ ] Hello Neighbor
+- [ ] HITMAN
+- [ ] HITMAN 3
+- [ ] Hob
+- [ ] Horace
+- [ ] Hue
+- [ ] Hyper Light Drifter
+- [ ] InnerSpace
+- [ ] Inside
+- [x] Into The Breach
+- [ ] Jurassic World Evolution
+- [ ] Just Cause 4
+- [ ] Killing Floor 2
+- [ ] Kingdom Come Deliverance
+- [ ] Kingdom New Lands
+- [x] Last Day of June
+- [ ] Layers of Fear
+- [ ] LEGO® Batman™ 2 DC Super Heroes
+- [ ] LEGO® Batman™ 3 Beyond Gotham
+- [x] LEGO® Batman™ The Videogame
+- [ ] Lifeless Planet: Premier Edition
+- [x] Limbo
+- [ ] Little Inferno
+- [ ] Minit
+- [x] Moonlighter
+- [ ] Mutant Year Zero Road to Eden
+- [ ] Mutazione
+- [ ] Neverwinter
+- [ ] Nuclear Throne
+- [ ] Offworld Trading Company
+- [x] **Overcooked**
+- [x] **Overcooked! 2**
+- [ ] Oxenfree
+- [ ] Pikuniku
+- [ ] Pillars of Eternity - Definitive Edition
+- [ ] Pine
+- [ ] Prey (2017)
+- [ ] Prison Architect
+- [ ] Q.U.B.E. 2
+- [ ] Rage 2
+- [ ] Rayman Legends
+- [ ] Rebel Galaxy
+- [ ] Remnant: From the Ashes
+- [ ] RiME
+- [ ] Rise of the Tomb Raider: 20 Year Celebration
+- [ ] Rocket League
+- [ ] RollerCoaster Tycoon 3: Complete Edition
+- [ ] RUINER
+- [x] Saints Row The Third Remastered
+- [ ] SAMURAI SHODOWN NEOGEO COLLECTION
+- [ ] Shadow of the Tomb Raider: Definitive Edition
+- [ ] Shadow Tactics: Blades of the Shogun
+- [ ] Sherlock Holmes Crimes and Punishments
+- [ ] Sid Meier's Civilization VI
+- [ ] Slime Rancher
+- [ ] SOMA
+- [ ] Stories Untold
+- [ ] Stranger Things 3: The Game
+- [ ] Sundered Eldritch Edition
+- [x] **SUPERHOT**
+- [ ] Surviving Mars
+- [ ] Tales of the Neon Sea
+- [ ] The Bridge
+- [ ] The End is Nigh
+- [ ] The Escapists
+- [ ] The Escapists 2
+- [ ] The Fall
+- [x] The First Tree
+- [ ] The Long Dark
+- [ ] The Messenger
+- [x] **The Stanley Parable**
+- [ ] The Talos Principle
+- [x] **The Witness**
+- [ ] The Wolf Among Us
+- [ ] Thimbleweed Park
+- [ ] This War of Mine
+- [x] Tomb Raider GOTY
+- [ ] Torchlight
+- [ ] Tormentor X Punisher
+- [ ] Totally Accurate Battle Simulator
+- [x] Totally Reliable Delivery Service
+- [ ] Towerfall Ascension
+- [ ] Trackmania
+- [ ] Transistor
+- [ ] Tyranny - Gold Edition
+- [x] Unreal Tournament
+- [x] Watch Dogs
+- [ ] Wheels of Aurelia
+- [ ] World of Goo
+- [ ] World War Z
+- [ ] Yooka-Laylee and the Impossible Lair
+
+### GOG
+- [ ] Absolute Drift
+- [ ] Alakabeth: World of Doom
+- [ ] Beneath a Steel Sky
+- [x] Bio Menace
+- [ ] Brigador
+- [x] Butcher
+- [ ] Cayne
+- [ ] Eschalon: Book 1
+- [ ] Flight of the Amazon Queen
+- [ ] Freespace 2
+- [ ] GWENT
+- [ ] Hellpoint
+- [ ] Hitman: Absolution
+- [ ] Jill of the Jungle
+- [ ] Lure of the Temptress
+- [ ] Mable & The Wood
+- [ ] Obduction
+- [ ] Sang-Froid: Tales of Werewolves
+- [ ] Serious Sam: The First Encounter
+- [ ] Shadowrun: Dragonfall - Director's Cut
+- [ ] Shadowrun Hong Kong - Extended Edition
+- [ ] Shadowrun Returns
+- [x] Shadow Warrior Classic Complete
+- [ ] Stargunner
+- [ ] Steel Rats
+- [ ] Symmetry
+- [x] Teenagent
+- [ ] The Witcher Enhanced Edition
+- [x] The Witcher 3 GOTY
+- [ ] Toonstruck
+- [ ] Tower of Time
+- [ ] Treasure Adventure Game
+- [ ] Tyrian 2000
+- [ ] Ultima 4
+- [ ] Ultima Worlds of Adventure 2
+- [ ] Wasteland 2 Director's Cut
+- [ ] Worlds of Ultima: The Savage Empire
+
+### Humble
+- [ ] Jalopy
+- [ ] Tacoma
+
+### Itch.io
+- [ ] Will Glow the Wisp
+
+### Origin
+- [ ] Battlefield 4
+- [ ] Battlefield V
+- [ ] Dead in Bermuda
+- [x] Dead Space
+- [ ] Dungeon Keeper
+- [x] **Medal of Honor: Pacific Assault**
+- [ ] Nox
+- [ ] Peggle
+- [x] **Plants vs Zombies**
+- [ ] Star Wars: Battlefront II
+- [ ] Star Wars Jedi: Fallen Order
+- [ ] Star Wars: Squadrons
+- [ ] Syberia II
+- [ ] The Sims 4
+
+### Rockstar Launcher
+- [x] Grand Theft Auto: San Andreas
+
+### Steam
+- [x] 7 Days to Die
+- [ ] ADR1FT
+- [ ] Age of Wonders III
+- [x] **AMID EVIL**
+- [ ] Apex Legends
+- [ ] Arma: Cold War Assault
+- [ ] Armor Of Heroes
+- [ ] BATTLETECH
+- [x] Brawlhalla
+- [ ] Call of Juarez: Gunslinger
+- [ ] Company of Heroes 2
+- [ ] Control Ultimate Edition
+- [x] Counter-Strike
+- [x] Counter-Strike: Condition Zero
+- [x] Counter-Strike: Global Offensive
+- [x] Counter-Strike: Source
+- [ ] Darwin Project
+- [x] Destiny 2
+- [ ] DiRT Rally
+- [ ] Don't Starve Together
+- [ ] Do Not Feed the Monkeys
+- [x] **DOOM (2016)**
+- [x] **DOOM 3**
+- [x] DOOM 3: Resurrection of Evil
+- [x] DOOM 64
+- [x] **DOOM Eternal**
+- [x] Drawful 2
+- [x] Dreadnought
+- [x] **DUSK**
+- [x] Elite Dangerous: Odyssey
+- [ ] Empyrion - Galactic Survival
+- [ ] ENDLESS™ Space - Definitive Edition
+- [ ] ETHEREAL
+- [ ] F1 2018
+- [x] Factorio
+- [ ] Fallout 3 - Game of the Year Edition
+- [ ] Fallout 4
+- [x] Fallout 76
+- [ ] Fallout: New Vegas
+- [ ] Finding Paradise
+- [x] **Ghostrunner**
+- [ ] Golden Axed: A Cancelled Prototype
+- [x] Goose Goose Duck
+- [ ] Gravity Wars
+- [x] **GRIS**
+- [ ] Guacamelee! Super Turbo Championship Edition
+- [x] Gunfire Reborn
+- [ ] Half-Life 2
+- [ ] Headsnatchers
+- [x] Heroes of Hammerwatch
+- [x] Hotline Miami
+- [ ] Infinitode 2
+- [ ] Injustice: Gods Among Us Ultimate Edition
+- [x] Insurgency
+- [x] **Ion Fury**
+- [x] Just Cause 2
+- [ ] Kabounce
+- [x] **Katana ZERO**
+- [x] Killing Floor
+- [ ] Lara Croft and the Temple of Osiris
+- [x] Left 4 Dead
+- [x] Left 4 Dead 2
+- [ ] Little Nightmares
+- [x] Looterkings
+- [x] **Mad Max**
+- [ ] Manual Samuel - Anniversary Edition
+- [ ] Mass Effect™ Legendary Edition
+- [x] Metro 2033
+- [ ] Metro: Last Light Redux
+- [ ] Metro Exodus Enhanced Edition
+- [x] **Monster Prom**
+- [x] No Man's Sky
+- [ ] OneShot
+- [ ] Payday 2
+- [ ] PlanetSide 2
+- [ ] POSTAL
+- [x] POSTAL 2
+- [ ] POSTAL 2: Paradise Lost
+- [x] Project Warlock
+- [x] Quake 4
+- [x] Quake Champions
+- [x] **Quake II RTX**
+- [x] Quake Live
+- [ ] Red Faction: Guerrilla Steam Edition
+- [x] Red Faction Guerrilla Re-Mars-tered
+- [ ] Red Wings
+- [ ] Regions Of Ruin
+- [ ] Return to Castle Wolfenstein
+- [x] S.T.A.L.K.E.R.: Shadow of Chernobyl
+- [ ] SEGA Mega Drive & Genesis Classics
+- [ ] Shadow Warrior Classic Redux
+- [ ] Shadow Warrior (2013)
+- [ ] Shadow Warrior 2
+- [x] Sleeping Dogs: Definitive Edition
+- [x] Splitgate
+- [ ] Star Conflict
+- [x] Stardew Valley
+- [x] Stellaris
+- [ ] Streets Of Kamurocho
+- [ ] Subnautica
+- [ ] **Superliminal**
+- [ ] Surviving Mars: Deluxe Edition
+- [ ] Sven Co-op
+- [ ] System Shock: Enhanced Edition
+- [ ] System Shock 2
+- [x] Team Fortress 2
+- [x] Terraria
+- [x] **Tetris® Effect: Connected**
+- [ ] The Deed
+- [x] The LEGO® NINJAGO® Movie Video Game
+- [ ] Titan Souls
+- [x] Tomb Raider
+- [x] TOXIKK
+- [ ] Transpose
+- [x] Tricky Towers
+- [ ] Trove
+- [ ] Ultimate Epic Battle Simulator
+- [x] **ULTRAKILL**
+- [x] **UNBEATABLE [white label]**
+- [x] Undertale
+- [x] Unfortunate Spacemen
+- [x] **Unravel Two**
+- [ ] UNI
+- [ ] Viscera Cleanup Detail: Shadow Warrior
+- [ ] VVVVVV
+- [x] Wandersong
+- [x] Warframe
+- [x] War Thunder
+- [x] **When the Darkness comes**
+- [x] Wolfenstein 3D
+- [ ] Wolfenstein 3D: Spear of Destiny
+- [x] Wolfenstein: The New Order
+- [x] **Wolfenstein: The Old Blood**
+- [ ] Wolfenstein: Youngblood
+- [ ] Wolfenstein II: The New Colossus
+- [ ] Yakuza Kiwami 2
+- [x] Zombie Army Trilogy
+
+### Ubisoft Connect
+- [x] Assassin's Creed IV: Black Flag
+- [x] Assassin's Creed Unity
+- [ ] Far Cry 3
+- [ ] Rayman Origins
+- [ ] Steep
+- [ ] Tom Clancy's The Division
+- [ ] Trials Rising
+- [ ] Watch Dogs 2
+
+### Miscellaneous
+- [x] Clone Hero
+- [x] **DOOM**
+- [x] **DOOM II: Hell on Earth**
+- [x] Duke Nukem 3D: Megaton Edition
+- [x] Enemy Territory: Quake Wars
+- [x] Final Doom
+- [x] Heretic
+- [x] Hexen
+- [x] Hitman 2: Silent Assassin
+- [x] Max Payne
+- [x] Max Payne 2
+- [x] Minecraft
+- [x] One Whole Unit Blood
+- [x] Prince of Persia: The Two Thrones
+- [ ] Rise of The Triad
+- [x] Star Wars: Dark Forces
+- [ ] Strife
+- [x] **The Amazing Spider-Man 2**
+- [x] **X-Men Origins: Wolverine**
