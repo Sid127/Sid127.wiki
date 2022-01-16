@@ -330,7 +330,7 @@ bold - finished
 - [x] Stellaris
 - [ ] Streets Of Kamurocho
 - [ ] Subnautica
-- [ ] **Superliminal**
+- [x] **Superliminal**
 - [ ] Surviving Mars: Deluxe Edition
 - [ ] Sven Co-op
 - [ ] System Shock: Enhanced Edition
