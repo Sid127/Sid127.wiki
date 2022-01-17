@@ -87,13 +87,13 @@ bold - finished
 - [ ] Killing Floor 2
 - [ ] Kingdom Come Deliverance
 - [ ] Kingdom New Lands
-- [x] Last Day of June
+- [x] **Last Day of June**
 - [ ] Layers of Fear
 - [ ] LEGO® Batman™ 2 DC Super Heroes
 - [ ] LEGO® Batman™ 3 Beyond Gotham
-- [x] LEGO® Batman™ The Videogame
+- [x] **LEGO® Batman™ The Videogame**
 - [ ] Lifeless Planet: Premier Edition
-- [x] Limbo
+- [x] **Limbo**
 - [ ] Little Inferno
 - [ ] Minit
 - [x] Moonlighter
@@ -102,7 +102,7 @@ bold - finished
 - [ ] Neverwinter
 - [ ] Nuclear Throne
 - [ ] Offworld Trading Company
-- [x] **Overcooked**
+- [x] **Overcooked!**
 - [x] **Overcooked! 2**
 - [ ] Oxenfree
 - [ ] Pikuniku
@@ -234,7 +234,7 @@ bold - finished
 - [ ] ADR1FT
 - [ ] Age of Wonders III
 - [x] **AMID EVIL**
-- [ ] Apex Legends
+- [x] Apex Legends
 - [ ] Arma: Cold War Assault
 - [ ] Armor Of Heroes
 - [ ] BATTLETECH
@@ -246,7 +246,7 @@ bold - finished
 - [x] Counter-Strike: Condition Zero
 - [x] Counter-Strike: Global Offensive
 - [x] Counter-Strike: Source
-- [ ] Darwin Project
+- [x] Darwin Project
 - [x] Destiny 2
 - [ ] DiRT Rally
 - [ ] Don't Starve Together
@@ -313,8 +313,7 @@ bold - finished
 - [x] Quake Champions
 - [x] **Quake II RTX**
 - [x] Quake Live
-- [ ] Red Faction: Guerrilla Steam Edition
-- [x] Red Faction Guerrilla Re-Mars-tered
+- [x] Red Faction: Guerrilla
 - [ ] Red Wings
 - [ ] Regions Of Ruin
 - [ ] Return to Castle Wolfenstein
@@ -360,7 +359,7 @@ bold - finished
 - [x] War Thunder
 - [x] **When the Darkness comes**
 - [x] Wolfenstein 3D
-- [ ] Wolfenstein 3D: Spear of Destiny
+- [x] Wolfenstein 3D: Spear of Destiny
 - [x] Wolfenstein: The New Order
 - [x] **Wolfenstein: The Old Blood**
 - [ ] Wolfenstein: Youngblood
@@ -384,7 +383,7 @@ bold - finished
 - [x] **DOOM II: Hell on Earth**
 - [x] Duke Nukem 3D: Megaton Edition
 - [x] Enemy Territory: Quake Wars
-- [x] Final Doom
+- [x] **Final Doom**
 - [x] Heretic
 - [x] Hexen
 - [x] Hitman 2: Silent Assassin
