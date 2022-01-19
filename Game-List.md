@@ -145,7 +145,7 @@ bold - finished
 - [x] **The Stanley Parable**
 - [ ] The Talos Principle
 - [x] **The Witness**
-- [ ] The Wolf Among Us
+- [x] **The Wolf Among Us**
 - [ ] Thimbleweed Park
 - [ ] This War of Mine
 - [x] Tomb Raider GOTY
