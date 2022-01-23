@@ -259,6 +259,7 @@ bold - finished
 - [x] Drawful 2
 - [x] Dreadnought
 - [x] **DUSK**
+- [ ] Dyson Sphere Program
 - [x] Elite Dangerous: Odyssey
 - [ ] Empyrion - Galactic Survival
 - [ ] ENDLESS™ Space - Definitive Edition
@@ -322,6 +323,7 @@ bold - finished
 - [ ] Shadow Warrior Classic Redux
 - [ ] Shadow Warrior (2013)
 - [ ] Shadow Warrior 2
+- [ ] SkateBird
 - [x] Sleeping Dogs: Definitive Edition
 - [x] Splitgate
 - [ ] Star Conflict
