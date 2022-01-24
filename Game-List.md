@@ -280,6 +280,7 @@ bold - finished
 - [x] Gunfire Reborn
 - [ ] Half-Life 2
 - [ ] Headsnatchers
+- [x] Helltaker
 - [x] Heroes of Hammerwatch
 - [x] Hotline Miami
 - [ ] Infinitode 2
