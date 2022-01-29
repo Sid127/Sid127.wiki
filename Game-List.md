@@ -253,7 +253,7 @@ bold - finished
 - [ ] Do Not Feed the Monkeys
 - [x] **DOOM (2016)**
 - [x] **DOOM 3**
-- [x] DOOM 3: Resurrection of Evil
+- [x] **DOOM 3: Resurrection of Evil**
 - [x] DOOM 64
 - [x] **DOOM Eternal**
 - [x] Drawful 2
